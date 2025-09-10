@@ -1,0 +1,200 @@
+/* 
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #2c3e50;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: #3498db;
+}
+
+
+.container {
+  max-width: 1200px;
+}
+
+.card {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.table th {
+  background: #2c3e50;
+  color: white;
+  font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+  background: rgba(52, 152, 219, 0.1);
+}
+
+
+.text-gradient {
+  background: linear-gradient(135deg, #1a252f, #2c3e50, #3498db);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+.shadow-soft {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.rounded-20 {
+  border-radius: 20px;
+} */
+
+
+/* index.css */
+
+/* Reset & Global Styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #DDD038; /* Beige */
+  color: #323232; /* Dark grey */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.6s ease, color 0.6s ease;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #DDD038; /* Beige */
+  transition: background-color 0.6s ease, box-shadow 0.4s ease;
+}
+
+.navbar a {
+  color: #323232 !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #2c3e50 !important;
+}
+
+/* Footer */
+footer {
+  background-color: #A69080; /* Aesthetic footer color */
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  transition: background-color 0.6s ease;
+}
+
+footer a {
+  color: #f4f6f9;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #DDD038; /* Match beige */
+}
+
+/* General link styling */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #2c3e50;
+}
+
+/* Bootstrap overrides */
+.container {
+  max-width: 1200px;
+}
+
+.card {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  color: #323232;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Table styling */
+.table th {
+  background: #323232;
+  color: white;
+  font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+  background: rgba(166, 144, 128, 0.2);
+  transition: background 0.3s ease;
+}
+
+/* Utility classes */
+.text-gradient {
+  background: linear-gradient(135deg, #323232, #2c3e50, #A69080);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  animation: gradientShift 6s ease infinite;
+}
+
+.shadow-soft {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.rounded-20 {
+  border-radius: 20px;
+}
+
+/* Animations */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-gradient {
+  background-size: 200% 200%;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f1d798;  /* light beige or your chosen color */
+  color: #323232; /* dark grey text */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+

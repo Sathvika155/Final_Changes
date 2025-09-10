@@ -1,0 +1,266 @@
+/* 
+.modern-navbar {
+  background: linear-gradient(135deg, #1a252f, #2c3e50) !important;
+  box-shadow: 0 8px 32px rgba(26, 37, 47, 0.6);
+  padding: 0.8rem 1rem;
+}
+
+.brand-text {
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: #ffffff !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.nav-link-modern {
+  font-weight: 600;
+  color: #ffffff !important; 
+  padding: 8px 16px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-link-modern:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #f1f1f1 !important;
+  transform: translateY(-2px);
+}
+
+
+.btn-register {
+  background: #3498db !important;
+  border: none !important;
+  color: #ffffff !important; 
+  font-weight: 600;
+  border-radius: 25px;
+  padding: 8px 20px;
+}
+
+.btn-register:hover {
+  background: #2980b9 !important;
+  transform: translateY(-2px) scale(1.05);
+} */
+
+/* ================= NAVBAR ================= */
+.modern-navbar {
+  background: #f1d798 !important; /* Beige background */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  padding: 0.8rem 1rem;
+  transition: background 0.5s ease, box-shadow 0.5s ease;
+}
+
+/* Brand Text */
+.brand-text {
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: #323232 !important; /* Dark grey */
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.brand-text:hover {
+  transform: scale(1.05);
+  color: #2c3e50 !important;
+}
+
+/* Nav Links */
+.nav-link-modern {
+  font-weight: 600;
+  color: #323232 !important; /* Dark grey text */
+  padding: 8px 16px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-link-modern:hover {
+  background: rgba(166, 144, 128, 0.25); /* Subtle footer-tone hover */
+  color: #2c3e50 !important;
+  transform: translateY(-2px);
+}
+
+/* Register/Login Button */
+.btn-register {
+  background: #A69080 !important; /* Footer aesthetic color */
+  border: none !important;
+  color: #fff !important; /* White text for contrast */
+  font-weight: 600;
+  border-radius: 25px;
+  padding: 8px 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-register:hover {
+  background: #8c7869 !important; /* Darker shade of footer tone */
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ================= FOOTER ================= */
+.footer-modern {
+  background: #deab75; /* Footer tone */
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  transition: background 0.5s ease;
+}
+
+.footer-modern a {
+  color: #f8eeee; /* Beige highlight */
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-modern a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modern-navbar {
+  animation: fadeSlideDown 0.6s ease forwards;
+}
+
+@keyframes buttonPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(166, 144, 128, 0.6);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px rgba(166, 144, 128, 0.6);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(166, 144, 128, 0.6);
+  }
+}
+
+.btn-register:hover {
+  animation: buttonPulse 0.8s ease-in-out;
+}
+
+/* ================= HERO SECTION ================= */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center; /* Center text */
+  color: #323232 !important; /* Dark grey/black text */
+ /* ✅ background image from public folder */
+  min-height: 100vh;
+  padding: 60px 20px;
+  animation: fadeInBg 1.2s ease forwards;
+  position: relative;
+  z-index: 1;
+}
+
+/* Ensure content inside is centered vertically */
+.hero-section .container,
+.hero-section .row {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Headings and text */
+.hero-section h1 {
+  color: #323232;
+  font-weight: 800;
+  margin-bottom: 20px;
+  animation: slideUp 1s ease forwards;
+}
+
+.hero-section p {
+  color: #323232;
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+/* Buttons */
+.hero-section .btn {
+  transition: all 0.3s ease;
+}
+
+.hero-section .btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeInBg {
+  from {
+    opacity: 0;
+    background-position: top;
+  }
+  to {
+    opacity: 1;
+    background-position: center;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.post-card{
+  background-color: #deab75;
+}
+.testimonals-section{
+  background-color:#deab75;
+}
+.card-carousel {
+  background-color: #f1d798;
+}
+.col-one{
+   color: #323232;
+
+}
+.con-home{
+  background-color: #f1d798;
+}
+
+.body {
+  background-color: #f1d798;
+}
+
+.jumbo{
+  background-color: #deab75;
+}
+.body-card{
+  /* background-color: #F5D8B2; */
+  /* background-color: #D3BBA7; */
+  background-color: #939393
+}
+.container-tall{
+   min-height: 78vh;
+   padding: 30px;
+}
